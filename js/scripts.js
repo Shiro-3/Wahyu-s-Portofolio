@@ -412,199 +412,86 @@ function isInViewport(element) {
     rect.bottom >= 0
   );
 }
-document.addEventListener(
-"DOMContentLoaded",
+document.addEventListener("DOMContentLoaded", () => {
+  const projects = [
+    {
+      title: "SK Mengajar Dosen",
+      image: "assets/Images/SK_Mengajar.png",
+      desc: "Automatic lecturer document generation",
+      categories: ["Data Engineering", "Automation"],
+      tech: ["PHP", "MySQL", "python-docx"],
+      project: "https://github.com/Shiro-3/SK_Mengajar_Dosen"
+    },
+    {
+      title: "SIMRS-IVET",
+      image: "assets/Images/simrs.png",
+      desc: "Integrated hospital management system",
+      categories: ["Data Engineering", "SQL"],
+      tech: ["PHP", "MySQL", "bootstrap", "ERD Design"],
+      project: "https://github.com/naufallathifan3/simrs"
+    },
+    {
+      title: "Multimodal Hoax Detection",
+      image: "assets/Images/hoax.png",
+      desc: "AI based hoax detection system",
+      categories: ["Machine Learning", "Python"],
+      tech: ["Python", "Pandas", "Matplotlib", "Tensorflow", "Keras"],
+      project: "https://github.com/Shiro-3/Multimodal_Hoax_Detection"
+    },
+    {
+      title: "NBSLabstore",
+      image: "assets/Images/NBSLabstore.png",
+      desc: "Companies inventory management system",
+      categories: ["Data Engineering", "MongoDB", "DBMS", "Web Development"],
+      tech: ["PHP", "SQL", "bootstrap", "ERD Design"],
+      project: ""
+    }
+  ];
 
-()=>{
-  const projects=[
+  const container = document.getElementById("projectContainer");
+  if (!container) return;
 
-    
-{
-  
-  title:
-  "SK Mengajar Dosen",
-  
-  image:
-  "assets/Images/SK_Mengajar.png",
-  
-  desc:
-  "Automatic lecturer document generation",
-  
-  category1:
-  "Data Engineering",
-  
-  category2:
-  "Automation",
-  
-  tech:[
-    "PHP",
-    "MySQL",
-    "python-docx"
-    ],
+  projects.forEach((p) => {
+    const hasLink = Boolean(p.project && p.project !== "#");
+    const isExternal = hasLink && /^https?:\/\//i.test(p.project);
+    const tagName = hasLink ? "a" : "article";
+    const linkAttrs = hasLink
+      ? ` href="${p.project}"${isExternal ? ' target="_blank" rel="noopener noreferrer"' : ""}`
+      : "";
 
-  project:
-  "https://github.com/Shiro-3/SK_Mengajar_Dosen"
-  
-},
+    const categoriesHtml = (p.categories || [])
+      .filter(Boolean)
+      .map((cat, idx) => `<span class="project-badge ${idx === 0 ? "category" : "accent"}">${cat}</span>`)
+      .join("");
 
-{
-  
-  title:
-  "SIMRS-IVET",
-  
-  image:
-  "assets/Images/simrs.png",
-  
-  desc:
-  "Integrated hospital management system",
-  
-  category1:
-  "Data Engineering",
-  
-  category2:
-  "SQL",
-  
-  tech:[
-    "PHP",
-    "MySQL",
-    "bootstrap",
-    "ERD Design"
-  ],
-  
-  project:
-  "https://github.com/naufallathifan3/simrs"
-  
-},
+    const techHtml = (p.tech || [])
+      .map((item) => `<span>${item}</span>`)
+      .join("");
 
-{
-
-  title:
-  "Multimodal Hoax Detection",
-
-  image:
-  "assets/Images/hoax.png",
-  
-  desc:
-  "AI based hoax detection system",
-  
-  category1:
-  "Machine Learning",
-  
-  category2:
-  "Python",
-  
-  tech:[
-    "Python",
-    "Pandas",
-    "Matplotlib",
-    "Tensorflow",
-    "Keras"
-  ],
-
-  project:
-  "https://github.com/Shiro-3/Multimodal_Hoax_Detection"
-
-},
-
-{
-
-  title:
-  "NBSLabstore",
-
-  image:
-  "assets/Images/NBSLabstore.png",
-  
-  desc:
-  "Companies inventory management system",
-  
-  category1:
-  "Data Engineering",
-  
-  category2:
-  "MongoDB",
-
-  category3:
-  "DBMS",
-
-  category4:
-  "Web Development",
-
-  tech:[
-    "PHP",
-    "SQL",
-    "bootstrap",
-    "ERD Design"
-  ],
-
-  project:
-  "#"
-
-}
-
-];
-
-const container=
-document.getElementById(
-"projectContainer"
-);
-
-
-if(!container)return;
-
-
-projects.forEach((p)=>{
-  container.innerHTML += `
-  <div class="col-lg-4">
-
-      <a href="${p.project}" class="project-card-new">
-
-          <img src="${p.image}" alt="${p.title}">
-
-          <div class="project-info">
-
-              <div class="project-category">
-                  <span class="project-badge category">${p.category1}</span>
-                  <span class="project-badge accent">${p.category2}</span>
-                  <span class="project-badge accent">${p.category3}</span>
-                  <span class="project-badge accent">${p.category4}</span>
-              </div>
-
-              <h4>${p.title}</h4>
-
-              <p>${p.desc}</p>
-
-              <div class="project-tech">
-                  ${p.tech.map(item => `
-                      <span>${item}</span>
-                  `).join("")}
-              </div>
-
+    container.innerHTML += `
+      <${tagName}${linkAttrs} class="project-card-new">
+        <img src="${p.image}" alt="${p.title}">
+        <div class="project-info">
+          <div class="project-category">
+            ${categoriesHtml}
           </div>
-
-      </a>
-
-  </div>
-  `;
-
+          <h4>${p.title}</h4>
+          <p>${p.desc}</p>
+          <div class="project-tech">
+            ${techHtml}
+          </div>
+        </div>
+      </${tagName}>
+    `;
+  });
 });
 
-});
+function scrollProjects(direction) {
+  const container = document.getElementById("projectContainer");
+  if (!container) return;
 
-function scrollProjects(direction){
-
-const container =
-document.getElementById(
-"projectContainer"
-);
-
-container.scrollBy({
-
-left:
-direction * 450,
-
-behavior:
-"smooth"
-
-});
-
+  container.scrollBy({
+    left: direction * 450,
+    behavior: "smooth"
+  });
 }

@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Personal portfolio of [Your Name] — IT Specialist, Developer & Tech Enthusiast based in Semarang, Indonesia." />
+  <meta name="description" content="Personal portfolio of Wahyu Tri Sulistianto — IT Specialist, Developer &amp; Tech Enthusiast based in Indonesia." />
   <title>Wahyu's Portofolio | IT Enthusiast &amp; Web Developer</title>
-  <link rel="icon" type="image/x-icon" href="assets\Icons\logo.png">
+  <link rel="icon" type="image/png" href="assets/Icons/logo.png">
 
   <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="css\style.css" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
@@ -41,6 +41,7 @@
         <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
         <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery/index.html">Gallery</a></li>
       </ul>
     </div>
   </div>
@@ -71,8 +72,9 @@
           which is also supported by visual competence in graphic design.
         </p>
         <div class="hero-buttons d-flex flex-wrap gap-3 mt-4">
-          <a href="#" class="btn-primary-custom" download aria-label="Download Resume">
-            <i class="fas fa-download me-2" aria-hidden="true"></i>Resume
+          <!-- Replace href with your CV PDF path (e.g. assets/CV_Wahyu.pdf) and add download attribute when ready -->
+          <a href="#contact" class="btn-primary-custom" aria-label="Request Resume via Contact">
+            <i class="fas fa-file-alt me-2" aria-hidden="true"></i>Resume
           </a>
           <a href="https://www.linkedin.com/in/wahyu-tri-sulistianto-86551424b" target="_blank" rel="noopener" class="btn-outline-custom" aria-label="LinkedIn">
             <i class="fab fa-linkedin me-2" aria-hidden="true"></i>LinkedIn
@@ -88,10 +90,9 @@
         <div class="profile-picture-wrapper" aria-hidden="true">
           <div class="profile-glow-ring"></div>
           <div class="profile-picture">
-            <!-- Replace src with your actual photo: src="assets/profile.jpg" -->
             <img
-              src="assets\Images\Profile.jpeg"
-              alt="[Your Name] — Profile Photo"
+              src="assets/Images/Profile.jpeg"
+              alt="Wahyu Tri Sulistianto — Profile Photo"
               width="340" height="340"
             />
           </div>
@@ -119,7 +120,220 @@
 
     <div class="timeline" role="list">
 
-      <!-- Experience 1: Research & Development -->
+      <!-- Experience 1: Internship -->
+      <div class="timeline-item timeline-item-right" role="listitem">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content">
+          <article class="timeline-card reveal">
+            <div class="timeline-header">
+              <div class="timeline-badges">
+                <span class="timeline-badge badge-research">Internship</span>
+                <span class="timeline-badge badge-research">MagangHub</span>
+              </div>
+              <span class="timeline-date">
+                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2026 – Now
+              </span>
+            </div>
+            <h3 class="timeline-role">MagangHub — Pangkalan PSDKP Kelas II Cilacap</h3>
+            <h4 class="timeline-org">Teknologi Informasi dan Dukungan Digital</h4>
+            <p class="timeline-desc">
+              Assisting in the management, maintenance, and development of information technology infrastructure
+              and digital services to support smooth operations, improve work efficiency, and ensure that the organization's
+              information systems operate optimally, securely, and sustainably.
+            </p>
+            <div class="timeline-tags" aria-label="Skills involved">
+              <span class="tag">Web Development</span>
+              <span class="tag">DBMS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Experience 2: Research & Development -->
+      <div class="timeline-item" role="listitem">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content">
+          <article class="timeline-card reveal">
+            <div class="timeline-header">
+              <div class="timeline-badges">
+                <span class="timeline-badge badge-research">Claude Academy</span>
+                <span class="timeline-badge badge-research">AI Fluency</span>
+              </div>
+              <span class="timeline-date">
+                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2026
+              </span>
+            </div>
+            <h3 class="timeline-role">Claude Academy - AI Fluency: Framework and Foundations</h3>
+            <p class="timeline-desc">
+              Learn to collaborate with AI effectively, efficiently, ethically,
+              and safely using the 4D framework: Delegation, Description, Discernment, and Diligence.
+            </p>
+            <div class="timeline-tags" aria-label="Skills involved">
+              <span class="tag">Anthropic</span>
+              <span class="tag">4D Framework</span>
+            </div>
+            <div class="timeline-project-link">
+              <a
+                href="https://drive.google.com/file/d/1KuGzsEvz9Md9jNIlx_S8UJ9rZJdyXhKx/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Project">
+                
+                <span>View Certificate</span>
+                <i class="fas fa-arrow-up-right-from-square"></i>
+
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Experience 3: Web Development -->
+      <div class="timeline-item timeline-item-right" role="listitem">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content">
+          <article class="timeline-card reveal">
+            <div class="timeline-header">
+              <div class="timeline-badges">
+                <span class="timeline-badge badge-accreditation">Web Project</span>
+                <span class="timeline-badge badge-accreditation">Accreditation</span>
+              </div>
+              <span class="timeline-date">
+                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2026
+              </span>
+            </div>
+            <h3 class="timeline-role">Study Program Website Development</h3>
+            <h4 class="timeline-org">Biro Sistem Informasi — UNISSULA</h4>
+            <p class="timeline-desc">
+              Collaborating with the Information Systems Bureau of UNISSULA to create
+              a Study Program websitethat supports the accreditation process and
+              the dissemination of academic information at Sultan Agung Islamic University Semarang.
+              Providing guidance to each study program admin in managing website content and features
+              to comply with ACQUIN international accreditation standards.
+            </p>
+            <div class="timeline-tags" aria-label="Skills involved">
+              <span class="tag">ACQUIN</span>
+              <span class="tag">WordPress</span>
+              <span class="tag">Sistem Informasi</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Experience 3: Mini Course -->
+      <div class="timeline-item" role="listitem">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content">
+          <article class="timeline-card reveal">
+            <div class="timeline-header">
+              <div class="timeline-badges">
+                <span class="timeline-badge badge-research">RevoU</span>
+                <span class="timeline-badge badge-research">Mini Course</span>
+              </div>
+              <span class="timeline-date">
+                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2026
+              </span>
+            </div>
+            <h3 class="timeline-role">Mini Course: Data Analytics</h3>
+            <p class="timeline-desc">
+              Learn the basics of data analytics from practitioners with
+              hands-on practice using Google Sheets and Looker Studio.
+            </p>
+            <div class="timeline-tags" aria-label="Skills involved">
+              <span class="tag">Logical Functions</span>
+              <span class="tag">Data Analytics</span>
+            </div>
+            <div class="timeline-project-link">
+              <a
+                href="https://drive.google.com/file/d/1KuGzsEvz9Md9jNIlx_S8UJ9rZJdyXhKx/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Project">
+                
+                <span>View Certificate</span>
+                <i class="fas fa-arrow-up-right-from-square"></i>
+
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Experience 4: Coding Camp -->
+      <div class="timeline-item timeline-item-right" role="listitem">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content">
+          <article class="timeline-card reveal">
+            <div class="timeline-header">
+              <div class="timeline-badges">
+                <span class="timeline-badge badge-research">RevoU</span>
+                <span class="timeline-badge badge-research">Coding Camp</span>
+              </div>
+              <span class="timeline-date">
+                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2026
+              </span>
+            </div>
+            <h3 class="timeline-role">Coding Camp: Software Engineering</h3>
+            <p class="timeline-desc">
+              Studying the ins and outs of software engineering from basic to advanced levels,
+              live coding sessions with experts, and building real mini projects for a portfolio.
+            </p>
+            <div class="timeline-tags" aria-label="Skills involved">
+              <span class="tag">Kiro</span>
+              <span class="tag">Development</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="timeline-project-link">
+              <a
+                href="https://drive.google.com/file/d/1KuGzsEvz9Md9jNIlx_S8UJ9rZJdyXhKx/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Project">
+                
+                <span>View Certificate</span>
+                <i class="fas fa-arrow-up-right-from-square"></i>
+
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Experience 5: Web Development Project -->
+      <div class="timeline-item" role="listitem">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-content">
+          <article class="timeline-card reveal">
+            <div class="timeline-header">
+              <div class="timeline-badges">
+                <span class="timeline-badge badge-research">SQL</span>
+                <span class="timeline-badge badge-research">Information System</span>
+              </div>
+              <span class="timeline-date">
+                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2025
+              </span>
+            </div>
+            <h3 class="timeline-role">SIMRS UNISVET — Sistem Informasi Manajemen RS</h3>
+            <p class="timeline-desc">
+              Hospital Information System Developer based on a website for nursing student practice.
+              Includes modules for patient registration, medical records, pharmacy, and queue management.
+              Implements CRUD (Create, Read, Update, Delete) features with MySQL database management.
+            </p>
+            <div class="timeline-tags" aria-label="Skills involved">
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Data Relationship</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Experience 6: Internship Project -->
       <div class="timeline-item timeline-item-right" role="listitem">
         <div class="timeline-dot" aria-hidden="true"></div>
         <div class="timeline-content">
@@ -150,58 +364,32 @@
         </div>
       </div>
 
-      <!-- Experience 2: Research & Development -->
+      <!-- Experience 7: Mini Bootcamp -->
       <div class="timeline-item" role="listitem">
         <div class="timeline-dot" aria-hidden="true"></div>
         <div class="timeline-content">
           <article class="timeline-card reveal">
             <div class="timeline-header">
               <div class="timeline-badges">
-                <span class="timeline-badge badge-research">SQL</span>
-                <span class="timeline-badge badge-research">Information System</span>
+                <span class="timeline-badge badge-research">DQLab</span>
+                <span class="timeline-badge badge-research">Data Analytics</span>
               </div>
               <span class="timeline-date">
                 <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2025
               </span>
             </div>
-            <h3 class="timeline-role">SIMRS UNISVET — Sistem Informasi Manajemen RS</h3>
+            <h3 class="timeline-role">Mini Bootcamp: Introduction to Data Analytics</h3>
             <p class="timeline-desc">
-              Hospital Information System Developer based on a website for nursing student practice.
-              Includes modules for patient registration, medical records, pharmacy, and queue management.
-              Implements CRUD (Create, Read, Update, Delete) features with MySQL database management.
-            </p>
-            <div class="timeline-tags" aria-label="Skills involved">
-              <span class="tag">PHP</span>
-              <span class="tag">MySQL</span>
-              <span class="tag">Data Relationship</span>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <!-- Experience 3: Research & Development -->
-      <div class="timeline-item timeline-item-right" role="listitem">
-        <div class="timeline-dot" aria-hidden="true"></div>
-        <div class="timeline-content">
-          <article class="timeline-card reveal">
-            <div class="timeline-header">
-              <div class="timeline-badges">
-                <span class="timeline-badge badge-research">DQLab Academy</span>
-                <span class="timeline-badge badge-research">SQL</span>
-              </div>
-              <span class="timeline-date">
-                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2025
-              </span>
-            </div>
-            <h3 class="timeline-role">Study Case: Data Analyst with Excel</h3>
-            <p class="timeline-desc">
-              Materi Pembelajaran terkait pengolahan dan penyajian hasil analisis data ke dalam bentuk visual yang mudah dipahami audiens,
-              serta merelasikan data dari berbagai tabel atau sumber menggunakan fungsi logika.
+              Learning materials related to the processing and presentation of data analysis results into
+              visually understandable forms for the audience, testing basic statistical hypotheses, and
+              studying algorithms to make predictions based on historical data.
             </p>
             <div class="timeline-tags" aria-label="Skills involved">
               <span class="tag">Logical Functions</span>
               <span class="tag">SQL</span>
-              <span class="tag">Query</span>
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
             </div>
             <div class="timeline-project-link">
               <a
@@ -220,92 +408,34 @@
         </div>
       </div>
 
-      <!-- Experience 4: Research & Development -->
-      <div class="timeline-item" role="listitem">
-        <div class="timeline-dot" aria-hidden="true"></div>
-        <div class="timeline-content">
-          <article class="timeline-card reveal">
-            <div class="timeline-header">
-              <div class="timeline-badges">
-                <span class="timeline-badge badge-research">DQLab Academy</span>
-                <span class="timeline-badge badge-research">Python</span>
-              </div>
-              <span class="timeline-date">
-                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2025
-              </span>
-            </div>
-            <h3 class="timeline-role">Study Case: Data Analyst with SQL & Python</h3>
-            <p class="timeline-desc">
-              Materi Pembelajaran terkait berinteraksi dengan basis data relasional dengan menggunakan library Pandas dan NumPy di Python 
-              untuk mencari korelasi antar variabel, menguji hipotesis statistik dasar, serta menemukan pola tersembunyi yang tidak terlihat 
-              di permukaan.
-            </p>
-            <div class="timeline-tags" aria-label="Skills involved">
-              <span class="tag">Python</span>
-              <span class="tag">SQL</span>
-              <span class="tag">Pandas</span>
-              <span class="tag">NumPy</span>
-            </div>
-            <div class="timeline-project-link">
-              <a
-                href="https://drive.google.com/file/d/1PkQTJRQgW8v5qGoH4g6U6PnZyR87wHOf/view?usp=drive_link"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-                aria-label="View Project SK-Mengajar Dosen">
-                
-                <span>View Certificate</span>
-                <i class="fas fa-arrow-up-right-from-square"></i>
-
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <!-- Experience 5: Research & Development -->
+      <!-- Experience 8: Research & Development -->
       <div class="timeline-item timeline-item-right" role="listitem">
         <div class="timeline-dot" aria-hidden="true"></div>
         <div class="timeline-content">
           <article class="timeline-card reveal">
             <div class="timeline-header">
-              <div class="timeline-badges">
-                <span class="timeline-badge badge-research">DQLab Academy</span>
-                <span class="timeline-badge badge-research">Machine Learning</span>
-              </div>
+              <span class="timeline-badge badge-research">R&amp;D</span>
               <span class="timeline-date">
-                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2025
+                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2024 – 2025
               </span>
             </div>
-            <h3 class="timeline-role">Study Case: Machine learning & AI for Beginner</h3>
+            <h3 class="timeline-role">Research &amp; Development — Team Member</h3>
+            <h4 class="timeline-org">PKM-KC: Microcontroller-Based Smart Food Warmer</h4>
             <p class="timeline-desc">
-              Materi Pembelajaran terkait memahami perbedaan mendasar antara Artificial Intelligence (AI), 
-              Machine Learning (ML), dan Deep Learning (DL), serta mempelajari algoritma untuk membuat prediksi berdasarkan data historis.
+              Designed and programmed an innovative portable food heating solution utilizing
+              microcontroller technology for integrating smart temperature control systems to enhance food convenience for mobile users
             </p>
             <div class="timeline-tags" aria-label="Skills involved">
-              <span class="tag">Python</span>
-              <span class="tag">Classification</span>
-              <span class="tag">Pandas</span>
-              <span class="tag">Normalization</span>
-            </div>
-            <div class="timeline-project-link">
-              <a
-                href="https://drive.google.com/file/d/1ZZhe_d8MzkyKfDvFpBLu1_CowLKELIK6/view?usp=drive_link"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-                aria-label="View Project SK-Mengajar Dosen">
-                
-                <span>View Certificate</span>
-                <i class="fas fa-arrow-up-right-from-square"></i>
-
-              </a>
+              <span class="tag">Research</span>
+              <span class="tag">Innovation</span>
+              <span class="tag">PKM-KC</span>
+              <span class="tag">Prototyping</span>
             </div>
           </article>
         </div>
       </div>
 
-      <!-- Experience 5: Research & Development -->
+      <!-- Experience 9: Certification -->
       <div class="timeline-item" role="listitem">
         <div class="timeline-dot" aria-hidden="true"></div>
         <div class="timeline-content">
@@ -313,20 +443,21 @@
             <div class="timeline-header">
               <div class="timeline-badges">
                 <span class="timeline-badge badge-research">Machine Learning</span>
-                <span class="timeline-badge badge-research">Python</span>
+                <span class="timeline-badge badge-research">CNN</span>
               </div>
               <span class="timeline-date">
                 <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2024
               </span>
             </div>
-            <h3 class="timeline-role">Object Detection dengan YOLOV8</h3>
-            <p class="timeline-desc">Membuat proyek individu untuk mendeteksi dan mengklasifikasi objek dari gambar menggunakan YOLOV8.
+            <h3 class="timeline-role">Object Detection with YOLOV8</h3>
+            <p class="timeline-desc">
+              Creating an individual project to detect and classify objects from images using YOLOV8.
             </p>
             <div class="timeline-tags" aria-label="Skills involved">
               <span class="tag">Python</span>
               <span class="tag">Matplotlib</span>
               <span class="tag">Pandas</span>
-              <span class="tag">Jupyter</span>
+              <span class="tag">Jupyter Notebook</span>
             </div>
             <div class="timeline-project-link">
               <a
@@ -345,7 +476,8 @@
         </div>
       </div>
 
-      <!-- Experience 6: Research & Development -->
+
+      <!-- Experience 10: Research & Development -->
       <div class="timeline-item timeline-item-right" role="listitem">
         <div class="timeline-dot" aria-hidden="true"></div>
         <div class="timeline-content">
@@ -371,46 +503,20 @@
         </div>
       </div>
 
-      <!-- Experience 7: Community Service -->
+      <!-- Experience 11: Leadership & Organization -->
       <div class="timeline-item" role="listitem">
         <div class="timeline-dot" aria-hidden="true"></div>
         <div class="timeline-content">
           <article class="timeline-card reveal">
             <div class="timeline-header">
-              <span class="timeline-badge badge-research">R&amp;D</span>
-              <span class="timeline-date">
-                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2024 – 2025
-              </span>
-            </div>
-            <h3 class="timeline-role">Research &amp; Development — Team Member</h3>
-            <h4 class="timeline-org">PKM-KC: Microcontroller-Based Smart Food Warmer</h4>
-            <p class="timeline-desc">
-              Designed and programmed an innovative portable food heating solution utilizing
-              microcontroller technology for integrating smart temperature control systems to enhance food convenience for mobile users
-            </p>
-            <div class="timeline-tags" aria-label="Skills involved">
-              <span class="tag">Research</span>
-              <span class="tag">Innovation</span>
-              <span class="tag">PKM-KC</span>
-              <span class="tag">Prototyping</span>
-            </div>
-          </article>
-        </div>
-      </div>
-      
-      <!-- Experience 8: Leadership -->
-      <div class="timeline-item timeline-item-right" role="listitem">
-        <div class="timeline-dot" aria-hidden="true"></div>
-        <div class="timeline-content">
-          <article class="timeline-card reveal">
-            <div class="timeline-header">
               <span class="timeline-badge badge-leadership">Leadership</span>
+              <span class="timeline-badge badge-leadership">Organization</span>
               <span class="timeline-date">
                 <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2023 – 2025
               </span>
             </div>
             <h3 class="timeline-role">Member of Legislative Body</h3>
-            <h4 class="timeline-org">SEMA FTI — Parlemen Paramartha Samahita</h4>
+            <h4 class="timeline-org">Student Senate - Faculty of Industrial Technology</h4>
             <p class="timeline-desc">
               Served as a Member of the Media Information and Publication Commission in the Student Legislative Body of the Faculty of Industrial Technology.
               Contributed to the dissemination of media information, student advocacy,
@@ -421,63 +527,6 @@
               <span class="tag">Leadership</span>
               <span class="tag">Advocacy</span>
               <span class="tag">Governance</span>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <!-- Experience 9: Project -->
-      <div class="timeline-item" role="listitem">
-        <div class="timeline-dot" aria-hidden="true"></div>
-        <div class="timeline-content">
-          <article class="timeline-card reveal">
-            <div class="timeline-header">
-              <div class="timeline-badges">
-                <span class="timeline-badge badge-accreditation">Web Project</span>
-                <span class="timeline-badge badge-accreditation">Accreditation</span>
-              </div>
-              <span class="timeline-date">
-                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2026
-              </span>
-            </div>
-            <h3 class="timeline-role">Pembuatan Website Program Studi</h3>
-            <h4 class="timeline-org">Biro Sistem Informasi — UNISSULA</h4>
-            <p class="timeline-desc">
-              Berkolaborasi dengan Biro Sistem Informasi UNISSULA untuk membuat website Program Studi
-              yang mendukung proses akreditasi dan penyampaian informasi akademik di Universitas Islam Sultan Agung Semarang.
-              Melakukan pendampingan kepada setiap admin program studi dalam mengelola konten dan fitur website agar sesuai dengan standar akreditasi internasional ACQUIN.
-            </p>
-            <div class="timeline-tags" aria-label="Skills involved">
-              <span class="tag">ACQUIN</span>
-              <span class="tag">Accreditation</span>
-              <span class="tag">Sistem Informasi</span>
-              <span class="tag">Infrastructure</span>
-            </div>
-          </article>
-        </div>
-      </div>
-      
-      <!-- Experience 10: Community Service -->
-      <div class="timeline-item timeline-item-right" role="listitem">
-        <div class="timeline-dot" aria-hidden="true"></div>
-        <div class="timeline-content">
-          <article class="timeline-card reveal">
-            <div class="timeline-header">
-              <span class="timeline-badge badge-community">Community</span>
-              <span class="timeline-date">
-                <i class="far fa-calendar-alt me-1" aria-hidden="true"></i>2025
-              </span>
-            </div>
-            <h3 class="timeline-role">Infrastructure &amp; Education Volunteer</h3>
-            <h4 class="timeline-org">KKN — Desa Banyumeneng</h4>
-            <p class="timeline-desc">
-              Led infrastructure improvement initiatives and educational development programs as part of community service (KKN) in Desa Banyumeneng. Organized digital literacy workshops, coordinated facility refurbishments, and facilitated teaching programs for local youth in underprivileged areas.
-            </p>
-            <div class="timeline-tags" aria-label="Skills involved">
-              <span class="tag">Community Service</span>
-              <span class="tag">Digital Literacy</span>
-              <span class="tag">Education</span>
-              <span class="tag">Infrastructure</span>
             </div>
           </article>
         </div>
@@ -717,7 +766,7 @@ SECTION 3 — PROJECTS
             <div class="contact-icon" aria-hidden="true"><i class="fas fa-envelope"></i></div>
             <div>
               <p class="contact-label">Email</p>
-              <a href="mailto:yourname@email.com" class="contact-value">sulistianto.wahyutri@gmail.com</a>
+              <a href="mailto:sulistianto.wahyutri@gmail.com" class="contact-value">sulistianto.wahyutri@gmail.com</a>
             </div>
           </div>
 
@@ -808,8 +857,7 @@ SECTION 3 — PROJECTS
       <div class="footer-brand">Wahyu Tri Sulistianto</div>
 
       <p class="footer-copy mb-0">
-        &copy; Copyright 2026.
-        <span class="text-accent" aria-label="love"></span>
+        &copy; Copyright <span id="footerYear">2026</span>.
       </p>
 
       <div class="footer-socials d-flex gap-3">
@@ -835,6 +883,6 @@ SECTION 3 — PROJECTS
 <!-- Bootstrap 5 Bundle JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 <!-- Custom JS -->
-<script src="js\scripts.js"></script>
+<script src="js/scripts.js"></script>
 </body>
 </html>
