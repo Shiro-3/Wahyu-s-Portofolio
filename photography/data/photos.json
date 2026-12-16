@@ -1,0 +1,492 @@
+[
+    {
+        "id": "photo-001",
+        "title": "Golden Hour",
+        "editStatus": "original",
+        "description": "A quiet sunrise.",
+        "category": "Nature",
+        "tags": [
+            "sunrise",
+            "golden-hour"
+        ],
+        "dateTaken": "2025-09-14",
+        "location": "Salatiga, Indonesia",
+        "images": {
+            "original": "assets/images/original/PXL_20250914_055435484.jpg",
+            "thumbnail": "assets/images/thumbnails/PXL_20250914_055435484.webp"
+        },
+        "camera": {
+            "device": "Realme XT",
+            "model": null,
+            "lens": null,
+            "shutterSpeed": "1/1582 s",
+            "iso": "93",
+            "aperture": "f/1.8",
+            "focalLength": "5,58 mm",
+            "exposureCompensation": null
+        },
+        "editing": null
+    },
+    {
+        "id": "photo-002",
+        "title": "Pink Sunrise",
+        "editStatus": "original",
+        "description": "A charmful sunrise.",
+        "category": "Nature",
+        "tags": [
+            "sunrise",
+            "pink-sky"
+        ],
+        "dateTaken": "2026-09-05",
+        "location": "Temanggung, Indonesia",
+        "images": {
+            "original": "assets/images/original/PXL_20260905_051834715.jpg",
+            "thumbnail": "assets/images/thumbnails/PXL_20260905_051834715.webp"
+        },
+        "camera": {
+            "device": "Realme XT",
+            "model": null,
+            "lens": null,
+            "shutterSpeed": "1/10 s",
+            "iso": "2717",
+            "aperture": "f/1.8",
+            "focalLength": "5,58 mm",
+            "exposureCompensation": null
+        },
+        "editing": null
+    },
+    {
+        "id": "photo-003",
+        "title": "Flowers in Bloom",
+        "editStatus": "edited",
+        "description": "the blooming of a beauty.",
+        "category": "Nature",
+        "tags": [
+            "Blossoms",
+            "Tabebuya",
+            "Sakura like",
+            "Spring"
+        ],
+        "dateTaken": "2026-09-13",
+        "location": "Salatiga, Indonesia",
+        "images": {
+            "original": "assets/images/original/IMG20260913082210.jpg",
+            "edited": "assets/images/edited/IMG20260913082210.jpg",
+            "thumbnail": "assets/images/thumbnails/IMG20260913082210.webp"
+        },
+        "camera": {
+            "device": "Realme XT",
+            "model": null,
+            "lens": null,
+            "shutterSpeed": "1/2300 s",
+            "iso": "200",
+            "aperture": "f/1.8",
+            "focalLength": "5,58 mm",
+            "exposureCompensation": null
+        },
+        "editing": {
+            "software": "Adobe Lightroom",
+            "editedAt": "2026-09-13",
+            "profile": "Japanese Mood",
+            "settings": [
+                {
+                    "section": "Crop",
+                    "name": "Portrait",
+                    "value": "Ratio 4:5",
+                    "unit": ""
+                },
+                {
+                    "section": "Light",
+                    "name": "Exposure",
+                    "value": "0.15",
+                    "unit": "EV"
+                },
+                {
+                    "section": "Light",
+                    "name": "Contrast",
+                    "value": "-8",
+                    "unit": ""
+                },
+                {
+                    "section": "Light",
+                    "name": "Highlights",
+                    "value": "-35",
+                    "unit": ""
+                },
+                {
+                    "section": "Light",
+                    "name": "Shadows",
+                    "value": "38",
+                    "unit": ""
+                },
+                {
+                    "section": "Light",
+                    "name": "Whites",
+                    "value": "-10",
+                    "unit": ""
+                },
+                {
+                    "section": "Light",
+                    "name": "Blacks",
+                    "value": "12",
+                    "unit": ""
+                },
+                {
+                    "section": "Detail",
+                    "name": "Sharpening",
+                    "value": "35",
+                    "unit": ""
+                },
+                {
+                    "section": "Detail",
+                    "name": "Radius",
+                    "value": "1.0",
+                    "unit": ""
+                },
+                {
+                    "section": "Detail",
+                    "name": "Detail",
+                    "value": "20",
+                    "unit": ""
+                },
+                {
+                    "section": "Detail",
+                    "name": "Masking",
+                    "value": "60",
+                    "unit": ""
+                },
+                {
+                    "section": "Effects",
+                    "name": "Vignette",
+                    "parameters": [
+                        { "name": "Amount", "value": "-8" },
+                        { "name": "Midpoint", "value": "45" },
+                        { "name": "Roundness", "value": "0" },
+                        { "name": "Feather", "value": "75" }
+                    ]
+                },
+                {
+                    "section": "Color",
+                    "subsection": "Mix/HSL",
+                    "groups": [
+                        {
+                            "name": "Red",
+                            "parameters": [
+                                { "name": "Hue", "value": 5 },
+                                { "name": "Saturation", "value": 8 },
+                                { "name": "Luminance", "value": 5 }
+                            ]
+                        },
+                        {
+                            "name": "Orange",
+                            "parameters": [
+                                { "name": "Hue", "value": 0 },
+                                { "name": "Saturation", "value": 0 },
+                                { "name": "Luminance", "value": 0 }
+                            ]
+                        },
+                        {
+                            "name": "Yellow",
+                            "parameters": [
+                                { "name": "Hue", "value": -10 },
+                                { "name": "Saturation", "value": -15 },
+                                { "name": "Luminance", "value": 10 }
+                            ]
+                        },
+                        {
+                            "name": "Green",
+                            "parameters": [
+                                { "name": "Hue", "value": -15 },
+                                { "name": "Saturation", "value": -20 },
+                                { "name": "Luminance", "value": 18 }
+                            ]
+                        },
+                        {
+                            "name": "Aqua",
+                            "parameters": [
+                                { "name": "Hue", "value": 0 },
+                                { "name": "Saturation", "value": 0 },
+                                { "name": "Luminance", "value": 0 }
+                            ]
+                        },
+                        {
+                            "name": "Blue",
+                            "parameters": [
+                                { "name": "Hue", "value": -8 },
+                                { "name": "Saturation", "value": -12 },
+                                { "name": "Luminance", "value": 18 }
+                            ]
+                        },
+                        {
+                            "name": "Purple",
+                            "parameters": [
+                                { "name": "Hue", "value": 5 },
+                                { "name": "Saturation", "value": 10 },
+                                { "name": "Luminance", "value": 8 }
+                            ]
+                        },
+                        {
+                            "name": "Magenta",
+                            "parameters": [
+                                { "name": "Hue", "value": 0 },
+                                { "name": "Saturation", "value": 0 },
+                                { "name": "Luminance", "value": 0 }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "section": "Color",
+                    "subsection": "Grading",
+                    "groups": [
+                        {
+                            "name": "Highlights",
+                            "parameters": [
+                                { "name": "Hue", "value": 40 },
+                                { "name": "Saturation", "value": 8 }
+                            ]
+                        },
+                        {
+                            "name": "Midtones",
+                            "parameters": [
+                                { "name": "Hue", "value": 340 },
+                                { "name": "Saturation", "value": 7 }
+                            ]
+                        },
+                        {
+                            "name": "Shadows",
+                            "parameters": [
+                                { "name": "Hue", "value": 215 },
+                                { "name": "Saturation", "value": 7 }
+                            ]
+                        },
+                        {
+                            "name": "Blending",
+                            "parameters": [
+                                { "name": "Value", "value": 55 }
+                            ]
+                        },
+                        {
+                            "name": "Balance",
+                            "parameters": [
+                                { "name": "Value", "value": 15 }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "id": "photo-004",
+        "title": "Lonely Tree",
+        "editStatus": "edited",
+        "description": "the tranquility of dusk in solitude.",
+        "category": "Nature",
+        "tags": [
+            "Sunset",
+            "Tree",
+            "Shilhouette",
+            "Calming Vibes",
+            "Autumn mood"
+        ],
+        "dateTaken": "2025-10-25",
+        "location": "Cilacap, Indonesia",
+        "images": {
+            "original": "assets/images/original/PXL_20251025_173553469.jpg",
+            "edited": "assets/images/edited/PXL_20251025_173553469.jpg",
+            "thumbnail": "assets/images/thumbnails/PXL_20251025_173553469.webp"
+        },
+        "camera": {
+            "device": "Realme XT",
+            "model": null,
+            "lens": null,
+            "shutterSpeed": "1/270 s",
+            "iso": "69",
+            "aperture": "f/1.8",
+            "focalLength": "5,58 mm",
+            "exposureCompensation": null
+        },
+        "editing": {
+            "software": "Adobe Lightroom",
+            "editedAt": "2025-10-25",
+            "profile": "Autumn Mood",
+            "settings": [
+                {
+                    "section": "Crop",
+                    "name": "Landscape",
+                    "value": "Ratio 4:3",
+                    "unit": ""
+                },
+                {
+                    "section": "White Balance",
+                    "name": "Temperature",
+                    "value": "29",
+                    "unit": ""
+                },
+                {
+                    "section": "Light",
+                    "name": "Exposure",
+                    "value": "-0.50",
+                    "unit": "EV"
+                },
+                {
+                    "section": "Light",
+                    "name": "Contrast",
+                    "value": "10",
+                    "unit": ""
+                },
+                {
+                    "section": "Light",
+                    "name": "Highlights",
+                    "value": "10",
+                    "unit": ""
+                },
+                {
+                    "section": "Light",
+                    "name": "Shadows",
+                    "value": "-20",
+                    "unit": ""
+                },
+                {
+                    "section": "Light",
+                    "name": "Whites",
+                    "value": "-10",
+                    "unit": ""
+                },
+                {
+                    "section": "Light",
+                    "name": "Blacks",
+                    "value": "0",
+                    "unit": ""
+                },
+                {
+                    "section": "Detail",
+                    "name": "Noise",
+                    "parameters": [
+                        { "name": "Noise Reduction", "value": "100" },
+                        { "name": "Detail", "value": "100" },
+                        { "name": "Contrast", "value": "0" }
+                    ]
+                },
+                {
+                    "section": "Effects",
+                    "name": "Effect",
+                    "parameters": [
+                        { "name": "Texture", "value": "50" },
+                        { "name": "Clarity", "value": "-30" },
+                        { "name": "Dehaze", "value": "-10" }
+                    ]
+                },
+                {
+                    "section": "Effects",
+                    "name": "Vignette",
+                    "parameters": [
+                        { "name": "Amount", "value": "-13" },
+                        { "name": "Midpoint", "value": "50" },
+                        { "name": "Feather", "value": "50" }
+                    ]
+                },
+                {
+                    "section": "Color",
+                    "subsection": "Mix/HSL",
+                    "groups": [
+                        {
+                            "name": "Red",
+                            "parameters": [
+                                { "name": "Hue", "value": 0 },
+                                { "name": "Saturation", "value": 0 },
+                                { "name": "Luminance", "value": 0 }
+                            ]
+                        },
+                        {
+                            "name": "Orange",
+                            "parameters": [
+                                { "name": "Hue", "value": -10 },
+                                { "name": "Saturation", "value": 6 },
+                                { "name": "Luminance", "value": -5 }
+                            ]
+                        },
+                        {
+                            "name": "Yellow",
+                            "parameters": [
+                                { "name": "Hue", "value": -10 },
+                                { "name": "Saturation", "value": 5 },
+                                { "name": "Luminance", "value": 0 }
+                            ]
+                        },
+                        {
+                            "name": "Green",
+                            "parameters": [
+                                { "name": "Hue", "value": 0 },
+                                { "name": "Saturation", "value": 0 },
+                                { "name": "Luminance", "value": 0 }
+                            ]
+                        },
+                        {
+                            "name": "Aqua",
+                            "parameters": [
+                                { "name": "Hue", "value": 0 },
+                                { "name": "Saturation", "value": 0 },
+                                { "name": "Luminance", "value": 0 }
+                            ]
+                        },
+                        {
+                            "name": "Blue",
+                            "parameters": [
+                                { "name": "Hue", "value": 0 },
+                                { "name": "Saturation", "value": 0 },
+                                { "name": "Luminance", "value": 0 }
+                            ]
+                        },
+                        {
+                            "name": "Purple",
+                            "parameters": [
+                                { "name": "Hue", "value": 0 },
+                                { "name": "Saturation", "value": 0 },
+                                { "name": "Luminance", "value": 0 }
+                            ]
+                        },
+                        {
+                            "name": "Magenta",
+                            "parameters": [
+                                { "name": "Hue", "value": 0 },
+                                { "name": "Saturation", "value": 0 },
+                                { "name": "Luminance", "value": 0 }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "section": "Color",
+                    "subsection": "Grading",
+                    "groups": [
+                        {
+                            "name": "Highlights",
+                            "parameters": [
+                                { "name": "Hue", "value": 55 },
+                                { "name": "Saturation", "value": 30 },
+                                { "name": "Luminance", "value": 5 }
+                            ]
+                        },
+                        {
+                            "name": "Midtones",
+                            "parameters": [
+                                { "name": "Hue", "value": 46 },
+                                { "name": "Saturation", "value": 21 },
+                                { "name": "Luminance", "value": 6 }
+                            ]
+                        },
+                        {
+                            "name": "Shadows",
+                            "parameters": [
+                                { "name": "Hue", "value": 80 },
+                                { "name": "Saturation", "value": 22 }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

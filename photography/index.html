@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A photography portfolio and editing journal by Wahyu Tri Sulistianto.">
+  <meta name="theme-color" content="#f5f4f0">
+  <title>Photography Journal | Wahyu Tri Sulistianto</title>
+  <link rel="icon" type="image/png" href="../assets/Icons/Logo-web.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/photography.css">
+  <script type="module" src="js/photography.js"></script>
+</head>
+<body class="photo-page">
+  <a class="photo-skip-link" href="#collection">Skip to photographs</a>
+  <header class="photo-header">
+    <nav class="photo-nav" aria-label="Photography navigation">
+      <a class="photo-brand" href="../index.html" aria-label="Wahyu Tri Sulistianto home">
+        <img src="../assets/Icons/Logo-web-galery.png" alt="">
+      </a>
+      <div class="photo-nav-links">
+        <a href="#top" aria-current="page">Photography</a>
+        <a href="../index.html">Home <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="photo-hero" aria-labelledby="journal-title">
+      <div class="photo-hero-copy">
+        <p class="photo-kicker">A VISUAL JOURNAL · WAHYU TRI SULISTIANTO</p>
+        <h1 id="journal-title">Photography<br><em>Journal.</em></h1>
+        <p class="photo-intro">A visual collection of moments, perspectives, and colors — captured through my lens and, when it serves the image, refined through editing.</p>
+        <p class="photo-count"><span id="photo-count">0</span> photographs <span aria-hidden="true">·</span> captured and considered</p>
+      </div>
+      <figure class="featured-photo" id="featured-photo">
+        <div class="featured-placeholder" aria-hidden="true"><span>THE PHOTO JOURNAL</span><span>Moments, in their own light.</span></div>
+        <figcaption id="featured-caption">A growing collection of photographs and the stories behind each frame.</figcaption>
+      </figure>
+      <span class="hero-index" aria-hidden="true">01 — 01</span>
+    </section>
+
+    <section class="collection-section" id="collection" tabindex="-1" aria-labelledby="collection-title">
+      <div class="collection-heading">
+        <div><p class="photo-kicker">SELECTED FRAMES</p><h2 id="collection-title">The collection<span>.</span></h2></div>
+        <p>Each frame keeps its capture details and, where relevant, the choices behind its edit.</p>
+      </div>
+      <div class="gallery-filters">
+        <section class="filter-group" aria-labelledby="status-filter-title">
+          <h3 class="filter-label" id="status-filter-title">Editing status</h3>
+          <div class="filter-list" id="photo-status-filters"></div>
+        </section>
+        <section class="filter-group" aria-labelledby="category-filter-title">
+          <h3 class="filter-label" id="category-filter-title">Category</h3>
+          <div class="filter-list" id="category-filters"></div>
+        </section>
+      </div>
+      <p class="gallery-status" id="gallery-status" role="status" aria-live="polite"></p>
+      <div class="photo-grid" id="photo-grid"></div>
+    </section>
+  </main>
+
+  <footer class="photo-footer">
+    <a class="photo-brand" href="../index.html" aria-label="Back to Wahyu's portfolio">
+      <img src="../assets/Icons/Logo-web-galery.png" alt="">
+    </a>
+    <p>© <span id="current-year"></span> Wahyu Tri Sulistianto <span>·</span> Photography &amp; editing journal</p>
+    <a href="../index.html">Back to portfolio <span aria-hidden="true">↗</span></a>
+  </footer>
+
+  <dialog class="photo-dialog" id="photo-dialog" closedby="any" aria-labelledby="detail-title">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <p class="photo-kicker">FRAME NOTES <span id="dialog-position"></span></p>
+        <div class="dialog-actions">
+          <button class="icon-button" id="previous-photo" type="button" aria-label="Previous photograph">←</button>
+          <button class="icon-button" id="next-photo" type="button" aria-label="Next photograph">→</button>
+          <button class="icon-button" id="fullscreen-photo" type="button" aria-label="View comparison fullscreen">⛶</button>
+          <button class="icon-button close-button" id="close-dialog" type="button" aria-label="Close photo details" autofocus>×</button>
+        </div>
+      </header>
+
+      <div class="dialog-content">
+        <section class="viewer-column" aria-label="Photograph and editing details">
+          <figure class="original-viewer" id="original-viewer" hidden>
+            <img class="single-photo-image" id="single-photo-image" alt="">
+            <figcaption id="single-photo-caption">Original photograph</figcaption>
+          </figure>
+          <div class="editing-viewer" id="editing-viewer" hidden>
+            <div class="comparison" id="comparison">
+            <img class="comparison-image comparison-edited" id="comparison-edited" alt="Edited photograph" draggable="false">
+            <div class="comparison-original-wrap" id="comparison-original-wrap">
+              <img class="comparison-image comparison-original" id="comparison-original" alt="Original photograph" draggable="false">
+            </div>
+            <span class="comparison-label label-original">Original</span>
+            <span class="comparison-label label-edited">Edited</span>
+            <div class="comparison-divider" id="comparison-divider" aria-hidden="true"><span>↔</span></div>
+            <input class="comparison-range" id="comparison-range" type="range" min="0" max="100" value="50" aria-label="Reveal edited image; use arrow keys to compare">
+            </div>
+            <p class="viewer-hint" id="viewer-hint">Drag, tap, or use the arrow keys to compare.</p>
+          </div>
+          <section class="editing-card" id="editing-card" hidden aria-label="Editing details">
+            <h3 class="photo-kicker editing-heading">THE EDIT</h3>
+            <p class="editing-empty" id="editing-empty" hidden>Editing details have not been documented for this photograph.</p>
+            <p class="editing-software" id="editing-software"></p>
+            <p class="editing-date" id="editing-date"></p>
+            <p class="editing-profile" id="editing-profile"></p>
+            <p class="editing-summary" id="editing-summary"></p>
+            <div class="settings-list" id="editing-settings"></div>
+            <p class="editing-notes" id="editing-notes"></p>
+          </section>
+          <section class="photo-notes-card" id="photo-notes-card" hidden aria-labelledby="photo-notes-title">
+            <p class="photo-kicker" id="photo-notes-title">PHOTO NOTES</p>
+            <p id="photo-notes"></p>
+          </section>
+        </section>
+
+        <aside class="detail-column">
+          <p class="photo-kicker" id="detail-category"></p>
+          <p class="detail-status-badge" id="detail-status-badge"></p>
+          <h2 id="detail-title"></h2>
+          <p class="detail-description" id="detail-description"></p>
+          <p class="detail-location" id="detail-location"></p>
+          <section class="metadata-section" aria-labelledby="metadata-title">
+            <h3 id="metadata-title">Capture details</h3>
+            <p class="metadata-source" id="metadata-source">EXIF is read from the original image when available.</p>
+            <dl class="metadata-list" id="metadata-list"></dl>
+          </section>
+          <section class="metadata-section" aria-labelledby="journal-notes-title">
+            <h3 id="journal-notes-title">About this frame</h3>
+            <p class="frame-date" id="frame-date"></p>
+            <ul class="tag-list" id="frame-tags"></ul>
+          </section>
+        </aside>
+      </div>
+      <p class="dialog-status" id="dialog-status" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+</body>
+</html>
