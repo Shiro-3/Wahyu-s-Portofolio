@@ -325,7 +325,7 @@ function appendMixControls(parent, groups) {
   return available.length;
 }
 
-function renderSettings(container, settings = []) {
+function renderSettings(container, settings = [], photoId = '') {
   container.replaceChildren();
   const entries = Array.isArray(settings) ? settings
     : Array.isArray(settings?.sections) ? settings.sections
@@ -401,7 +401,15 @@ function renderSettings(container, settings = []) {
     appendContext(section, sectionData.source);
     addDescription(section, sectionData.source.description);
     let contentCount = appendParameters(section, sectionData.parameters);
-    contentCount += appendGroups(section, sectionData.groups, 'h5');
+    if (photoId === 'photo-005' && sectionData.name.toLowerCase() === 'selective') {
+      const areas = document.createElement('div');
+      areas.className = 'selective-area-grid';
+      const areaCount = appendGroups(areas, sectionData.groups, 'h5');
+      if (areaCount) section.append(areas);
+      contentCount += areaCount;
+    } else {
+      contentCount += appendGroups(section, sectionData.groups, 'h5');
+    }
 
     sectionData.subsections.forEach(subsectionData => {
       const subsection = document.createElement('section');
@@ -429,9 +437,11 @@ function renderSettings(container, settings = []) {
       renderedSections.push({ name: sectionData.name.toLowerCase(), element: section });
     }
   });
-  const detailSectionNames = new Set(['light', 'lights', 'detail', 'effects']);
+  const detailSectionNames = photoId === 'photo-005'
+    ? new Set(['tune image', 'white balance', 'details'])
+    : new Set(['light', 'lights', 'detail', 'effects']);
   const detailSections = document.createElement('div');
-  detailSections.className = 'settings-section-trio';
+  detailSections.className = `settings-section-trio${photoId === 'photo-005' ? ' photo-005-settings-trio' : ''}`;
   let insertedDetailSections = false;
   renderedSections.forEach(({ name, element }) => {
     if (detailSectionNames.has(name)) {
@@ -522,7 +532,7 @@ export function initPhotoDetail({ photos, dialog, elements }) {
     setText(elements.profile, editing.profile);
     setText(elements.summary, editing.summary);
     setText(elements.notes, editing.notes);
-    const hasRenderedSettings = renderSettings(elements.settings, editing.settings);
+    const hasRenderedSettings = renderSettings(elements.settings, editing.settings, photo.id);
     const hasEditingInfo = Boolean(editing.software || editing.editedAt || editing.profile
       || editing.summary || editing.notes || hasRenderedSettings);
     elements.editingEmpty.hidden = hasEditingInfo;

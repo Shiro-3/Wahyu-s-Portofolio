@@ -68,7 +68,7 @@
             "Spring"
         ],
         "dateTaken": "2026-09-13",
-        "location": "Salatiga, Indonesia",
+        "location": "Temanggung, Indonesia",
         "images": {
             "original": "assets/images/original/IMG20260913082210.jpg",
             "edited": "assets/images/edited/IMG20260913082210.jpg",
@@ -488,5 +488,150 @@
                 }
             ]
         }
-    }
-]
+    },
+    {
+        "id": "photo-005",
+        "title": "Whisper of Nature",
+        "editStatus": "edited",
+        "description": "peace in the simplicity of nature.",
+        "category": "Nature",
+        "tags": [
+            "Landscape",
+            "Green Hills",
+            "Blue Sky",
+            "Natural Light"
+        ],
+        "dateTaken": "2026-12-27",
+        "location": "Temanggung, Indonesia",
+        "images": {
+            "original": "assets/images/original/PXL_20261227_083757270.jpg",
+            "edited": "assets/images/edited/PXL_20261227_083757270.jpeg",
+            "thumbnail": "assets/images/thumbnails/PXL_20261227_083757270.webp"
+        },
+        "camera": {
+            "device": "Realme XT",
+            "model": null,
+            "lens": null,
+            "shutterSpeed": "1/1961 s",
+            "iso": "93",
+            "aperture": "f/1.8",
+            "focalLength": "5,58 mm",
+            "exposureCompensation": null
+        },
+        "editing": {
+            "software": "Snapseed",
+            "editedAt": "2026-12-27",
+            "profile": "Nature",
+            "settings": [
+                {
+                    "section": "Crop",
+                    "name": "Landscape",
+                    "value": "Ratio 16:9",
+                    "unit": ""
+                },
+                {
+                    "section": "Crop",
+                    "name": "Rotate",
+                    "value": "-2,24°",
+                    "unit": ""
+                },
+                {
+                    "section": "Tune Image",
+                    "name": "Brightness",
+                    "value": "10",
+                    "unit": ""
+                },
+                {
+                    "section": "Tune Image",
+                    "name": "Contrast",
+                    "value": "12",
+                    "unit": ""
+                },
+                {
+                    "section": "Tune Image",
+                    "name": "Saturation",
+                    "value": "8",
+                    "unit": ""
+                },
+                {
+                    "section": "Tune Image",
+                    "name": "Ambiance",
+                    "value": "20",
+                    "unit": ""
+                },
+                {
+                    "section": "Tune Image",
+                    "name": "Highlights",
+                    "value": "-35",
+                    "unit": ""
+                },
+                {
+                    "section": "Tune Image",
+                    "name": "Shadows",
+                    "value": "35",
+                    "unit": ""
+                },
+                {
+                    "section": "Tune Image",
+                    "name": "Warmth",
+                    "value": "3",
+                    "unit": ""
+                },
+                {
+                    "section": "White Balance",
+                    "name": "Temperature",
+                    "value": "3",
+                    "unit": ""
+                },
+                {
+                    "section": "White Balance",
+                    "name": "Tint",
+                    "value": "2",
+                    "unit": ""
+                },
+                {
+                    "section": "Details",
+                    "name": "Sharpening",
+                    "value": "20",
+                    "unit": ""
+                },
+                {
+                    "section": "Details",
+                    "name": "Structure",
+                    "value": "15",
+                    "unit": ""
+                },
+                {
+                    "section": "Selective",
+                    "name": "Area 1 - Tree",
+                    "parameters": [
+                        { "name": "Brightness", "value": "15" },
+                        { "name": "Contrast", "value": "10" },
+                        { "name": "Saturation", "value": "8" },
+                        { "name": "Structure", "value": "15" }
+                    ]
+                },
+                {
+                    "section": "Selective",
+                    "name": "Area 2 - Hills",
+                    "parameters": [
+                        { "name": "Brightness", "value": "15" },
+                        { "name": "Contrast", "value": "10" },
+                        { "name": "Saturation", "value": "5" },
+                        { "name": "Structure", "value": "10" }
+                    ]
+                },
+                    {
+                        "section": "Selective",
+                        "name": "Area 3 - Sky",
+                        "parameters": [
+                            { "name": "Brightness", "value": "-5" },
+                            { "name": "Contrast", "value": "10" },
+                            { "name": "Saturation", "value": "10" },
+                            { "name": "Structure", "value": "10" }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]

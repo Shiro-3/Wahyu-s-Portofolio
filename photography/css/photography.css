@@ -138,6 +138,11 @@
 .settings-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 16px; }
 .settings-section-trio { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; align-items: start; }
 .settings-section-trio > .settings-section { min-width: 0; padding: 12px; border: 1px solid var(--pj-dark-line); background: rgb(255 255 255 / 2%); }
+.photo-005-settings-trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.selective-area-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.selective-area-grid > .setting-group { min-width: 0; padding: 10px 8px; }
+.photo-005-settings-trio > .settings-section, .selective-area-grid > .setting-group { overflow-wrap: anywhere; }
+.photo-005-settings-trio .setting-parameter, .selective-area-grid .setting-parameter { column-gap: 4px; }
 .settings-section { min-width: 0; padding-top: 13px; border-top: 1px solid var(--pj-dark-line); }
 .settings-section-title { margin: 0 0 9px; color: #e3b39f; font: 700 11px var(--pj-font-display); letter-spacing: .12em; text-transform: uppercase; }
 .setting-subsection { margin: 13px 0 0 10px; padding-left: 12px; border-left: 1px solid #4a403c; }
